@@ -1,6 +1,12 @@
-# Hi, I’m Hawra AlFaraj 👋
+<div align="center">
 
-### Full-Stack Developer | Real-Time Systems | Applied AI
+# Hi, I’m Hawra Isa 👋
+
+### Full-Stack Developer | AI | ML
+
+</div>
+
+### About Me
 
 I’m a full-stack developer based in Bahrain with experience building web
 applications, APIs, real-time systems, systems-level software, and applied
@@ -10,47 +16,32 @@ I enjoy solving technical problems, understanding how systems work, and
 building software with a focus on clean code, performance, and usability.
 
 - 🔭 Currently building full-stack and applied AI projects
-- 🌱 Expanding my knowledge of machine learning and system design
+- 🌱 **Currently exploring:** Deep learning architectures and distributed system design
 - 📫 Reach me at: [my email](mailto:hawra.isa94@gmail.com)
-- 💼 [LinkedIn](www.linkedin.com/in/hawra-a-3a7b58162)
-- 🍵 Outside coding, I’m usually looking for a new matcha bubble tea to try
+- 💼 [LinkedIn](https://www.linkedin.com/in/hawra-i-3a7b58162/)
+- 🍵 Outside coding, I’m usually on the hunt for a new matcha bubble tea to try
 
 ---
 
 ## Featured Projects
 
-### [Real-Time Forum](REPOSITORY_URL)
-
-A single-page forum with authentication, posts, comments, private messaging,
-online-user status, and real-time notifications.
-
-**Technologies:** Go, JavaScript, SQLite, WebSockets
-
-### [Custom JavaScript Framework](REPOSITORY_URL)
-
-A frontend framework created from scratch with DOM abstraction, routing,
-state management, event handling, reusable components, and documentation.
-
-**Technologies:** JavaScript, HTML, CSS
-
-### [Vision Track](REPOSITORY_URL)
+### [Vision Track]
 
 A real-time computer-vision system that detects, tracks, and counts people
 across multiple video streams.
 
 **Technologies:** Python, YOLOv8, ByteTrack, OpenCV, Streamlit
 
-### [GraphQL Profile Dashboard](REPOSITORY_URL)
+### [GraphQL Profile Dashboard]
 
 An authenticated dashboard that retrieves user progress through GraphQL
 and presents statistics using custom SVG visualizations.
 
 **Technologies:** JavaScript, GraphQL, JWT, SVG
 
-### [Multilingual Document Categorization](REPOSITORY_URL)
+### [Multilingual Document Categorization]
 
-An English and Spanish document-classification and tagging pipeline that
-achieved 89.93% test accuracy.
+An English and Spanish document-classification and tagging pipeline
 
 **Technologies:** Python, TensorFlow, DistilBERT, SpaCy
 
@@ -85,4 +76,8 @@ achieved 89.93% test accuracy.
 
 ## GitHub Activity
 
+<div align="center">
+
 [![Hawra’s profile details](https://raw.githubusercontent.com/HawraIsa/HawraIsa/main/profile-summary-card-output/merko/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+
+</div>
