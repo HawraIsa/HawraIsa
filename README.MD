@@ -25,25 +25,37 @@ building software with a focus on clean code, performance, and usability.
 
 ## Featured Projects
 
-### [Vision Track]
+### [Vision Track](https://github.com/HawraIsa/vision-track)
 
 A real-time computer-vision system that detects, tracks, and counts people
 across multiple video streams.
 
 **Technologies:** Python, YOLOv8, ByteTrack, OpenCV, Streamlit
 
-### [GraphQL Profile Dashboard]
+### [GraphQL Profile Dashboard](https://github.com/HawraIsa/GRAPHQL)
 
 An authenticated dashboard that retrieves user progress through GraphQL
 and presents statistics using custom SVG visualizations.
 
 **Technologies:** JavaScript, GraphQL, JWT, SVG
 
-### [Multilingual Document Categorization]
+### [Multilingual Document Categorization](https://github.com/HawraIsa/Document-categorization)
 
 An English and Spanish document-classification and tagging pipeline
 
 **Technologies:** Python, TensorFlow, DistilBERT, SpaCy
+
+### [Emotion detector](https://github.com/HawraIsa/emotions-detector)
+
+ A project that detects facial emotions from an image, webcam, or recorded video.
+
+**Technologies:** Python, OpenCV, TensorFlow, CNN, NumPy, Computer Vision
+
+### [Titanic ML](https://github.com/HawraIsa/titanic-ml)
+
+A machine learning model to predict passenger survival on the Titanic based on passenger characteristics.
+
+**Technologies:** Python, Pandas, Scikit-learn, Jupyter Notebook, NumPy
 
 ---
 
@@ -66,18 +78,27 @@ An English and Spanish document-classification and tagging pipeline
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
+### AI, Machine Learning and Data Science
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+
+### APIs and Communication
+
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat&logo=fastapi&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat&logo=socketdotio&logoColor=white)
+
 ### Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 
----
-
-## GitHub Activity
-
-<div align="center">
-
-[![Hawra’s profile details](https://raw.githubusercontent.com/HawraIsa/HawraIsa/main/profile-summary-card-output/merko/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-
-</div>
